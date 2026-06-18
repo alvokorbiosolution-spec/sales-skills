@@ -66,6 +66,7 @@ If the request maps to a platform-specific skill, route:
 - Vista Social setup, config, listening add-on, or integrations → `/sales-vistasocial [question]`
 - Octolens setup, config, API, MCP server, or webhooks → `/sales-octolens [question]`
 - Socialhose setup, config, webhooks, or monitoring speeds → `/sales-socialhose [question]`
+- Xquik setup, MCP connection, REST API, webhooks, extraction workflows, or X/Twitter data automation → `/sales-xquik [question]`
 - Xpoz setup, MCP connection, SDK, or social data API → `/sales-xpoz [question]`
 - Konnect Insights setup, unified inbox, CRM sync, Zapier, or crisis alerts → `/sales-konnectinsights [question]`
 - KeyMentions setup, Reddit keyword monitoring, AI comments, or auto-publish → `/sales-keymentions [question]`
@@ -191,6 +192,7 @@ This skill covers a strategy domain across many platforms. **Before pointing the
 - `/sales-vistasocial` — Vista Social platform help — all-in-one social media management with publishing (15+ networks), unified inbox, analytics, social listening add-on, review management, Zapier/Make
 - `/sales-octolens` — Octolens platform help — developer-first social listening (Reddit, GitHub, HN, X, LinkedIn, Bluesky, Stack Overflow, DEV.to), AI relevance scoring, MCP server for Claude/Cursor, REST API, webhooks
 - `/sales-socialhose` — Socialhose platform help — social listening with transparent pricing, no annual contracts, flexible monitoring speeds (daily/high-frequency/crisis), webhooks (Pro+)
+- `/sales-xquik` - Xquik platform help - X/Twitter data workflows for AI agents with REST API, MCP, SDKs, webhooks, extraction workflows, monitors, and confirmation-gated publishing actions
 - `/sales-xpoz` — Xpoz platform help — social data API and MCP server for AI agents, 1.5B+ indexed posts across Twitter/X, Instagram, TikTok, Reddit, TypeScript/Python SDKs, free tier
 - `/sales-konnectinsights` — Konnect Insights platform help — omnichannel CXM, social listening, unified inbox (30+ channels), publishing, Zapier, REST API, native CRM connectors
 - `/sales-keymentions` — KeyMentions platform help — Reddit keyword monitoring with AI comment generation and auto-publish for lead generation

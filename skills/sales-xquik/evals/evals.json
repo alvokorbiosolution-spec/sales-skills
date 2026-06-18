@@ -1,0 +1,58 @@
+{
+  "skill_name": "sales-xquik",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "I want Claude Code to search recent X mentions through Xquik MCP",
+      "expected_output": "Routes to MCP setup, verifies API-key auth, recommends a small read-only test, and points to the public MCP docs or source skill for exact setup details",
+      "assertions": [
+        {
+          "name": "routes_to_mcp",
+          "description": "Recognizes that the request is about connecting Xquik MCP to an AI agent"
+        },
+        {
+          "name": "mentions_api_key_auth",
+          "description": "States that the MCP endpoint requires dashboard API-key authentication"
+        },
+        {
+          "name": "starts_with_read_test",
+          "description": "Recommends verifying the connection with a small read-only call before building a larger workflow"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "prompt": "Export followers every week and send the results to our CRM",
+      "expected_output": "Chooses REST or SDK based on stack, plans extraction jobs, polling, pagination, deduplication, and downstream field mapping",
+      "assertions": [
+        {
+          "name": "chooses_rest_or_sdk",
+          "description": "Selects an application integration path instead of MCP when the user is building a scheduled backend workflow"
+        },
+        {
+          "name": "covers_export_workflow",
+          "description": "Includes job creation, status polling, pagination, and export handling"
+        },
+        {
+          "name": "covers_downstream_mapping",
+          "description": "Mentions deduplication and field mapping before sending records to the CRM"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Which social listening tool should we buy for brand sentiment?",
+      "expected_output": "Routes to sales-social-listening for cross-tool strategy instead of treating Xquik as the only option",
+      "assertions": [
+        {
+          "name": "routes_to_strategy",
+          "description": "Recognizes a cross-tool buying question and routes to sales-social-listening"
+        },
+        {
+          "name": "does_not_force_xquik",
+          "description": "Does not present Xquik as the only suitable social listening tool"
+        }
+      ]
+    }
+  ]
+}

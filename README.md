@@ -501,6 +501,7 @@ Router recommends a 4-skill sequence:
 | `/sales-octolens` | Octolens — developer-first social listening (Reddit, GitHub, HN, X, LinkedIn, Bluesky, Stack Overflow, DEV.to), AI relevance scoring, MCP server, REST API, webhooks |
 | `/sales-konnectinsights` | Konnect Insights — omnichannel CXM with social listening, unified inbox (30+ channels), analytics, publishing, crisis management, Zapier (7 triggers), REST API, native CRM connectors |
 | `/sales-socialhose` | Socialhose — social listening with transparent pricing, no annual contracts, flexible monitoring speeds (daily/high-frequency/crisis), webhooks (Pro+) |
+| `/sales-xquik` | Xquik - X/Twitter data workflows for AI agents with REST API, MCP, SDKs, webhooks, extraction workflows, monitors, and confirmation-gated publishing actions |
 | `/sales-xpoz` | Xpoz — social data API and MCP server for AI agents, 1.5B+ indexed posts across Twitter/X, Instagram, TikTok, Reddit, TypeScript/Python SDKs, free tier |
 | `/sales-keymentions` | KeyMentions — Reddit keyword monitoring with AI comment generation and auto-publish for lead generation, virality detection |
 | `/sales-syften` | Syften — AI-filtered keyword monitoring across Reddit, HN, X, Bluesky, Mastodon, GitHub, YouTube, Stack Exchange, Dev.to, 15+ community platforms, sub-minute alerts, REST API, webhooks |
